@@ -1,0 +1,184 @@
+Title,Category,Filename
+Attention Is All You Need,Fundamentals,001 - Attention Is All You Need.pdf
+More Agents Is All You Need,Fundamentals,002 - More Agents Is All You Need.pdf
+Can AI Expand the Human Mind?,Fundamentals,003 - Can AI Expand the Human Mind.pdf
+The Real Barrier to LLM Agent Usability is Agentic ROI,Fundamentals,004 - The Real Barrier to LLM Agent Usability is Agentic ROI.pdf
+AI Agents That Matter,Fundamentals,005 - AI Agents That Matter.pdf
+Prompt engineering as a new 21st century skill,Fundamentals,006 - Prompt engineering as a new 21st century skill.pdf
+A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities,Fundamentals,007 - A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities.pdf
+A Survey on Large Language Model based Autonomous Agents,Fundamentals,008 - A Survey on Large Language Model based Autonomous Agents.pdf
+A qualitative shift in AI capabilities: A “bitter lesson” for human-AI interaction research?,Fundamentals,009 - A qualitative shift in AI capabilities.pdf
+Measuring AI agent autonomy in practice,Fundamentals,010 - Measuring AI agent autonomy in practice.pdf
+"Toward Efficient Agents: Memory, Tool learning, and Planning",Fundamentals,"011 - Toward Efficient Agents Memory, Tool learning, and Planning.pdf"
+A warning about ‘model welfare’,Fundamentals,012 - A warning about ‘model welfare’.pdf
+The Value of Prompting Skills,Fundamentals,013 - The Value of Prompting Skills.pdf
+Kimi K2.5: Visual Agentic Intelligence,Fundamentals,014 - Kimi K2.5 Visual Agentic Intelligence.pdf
+"Agentic AI: A Comprehensive Survey of Architectures, Applications, and Future Directions",Fundamentals,"015 - Agentic AI A Comprehensive Survey of Architectures, Applications, and Future Directions.pdf"
+A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications,Prompt Engineering/Context Engineering,016 - A Systematic Survey of Prompt Engineering in Large Language Models Techniques and Applications.pdf
+ReAct: Synergizing Reasoning and Acting in Language Models,Prompt Engineering/Context Engineering,017 - ReAct Synergizing Reasoning and Acting in Language Models.pdf
+What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use,Prompt Engineering/Context Engineering,018 - What Should We Engineer in Prompts.pdf
+On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models,Prompt Engineering/Context Engineering,019 - On the Brittle Foundations of ReAct Prompting for Agentic Large Language Models.pdf
+When combinations of humans and AI are useful: A systematic review and meta-analysis,(Design for) Human-AI Interaction,020 - When combinations of humans and AI are useful A systematic review and meta-analysis.pdf
+Guidelines for Human-AI Interaction,(Design for) Human-AI Interaction,021 - Guidelines for Human-AI Interaction.pdf
+"Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design",(Design for) Human-AI Interaction,"022 - Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design.pdf"
+A model for types and levels of human interaction with automation,(Design for) Human-AI Interaction,023 - A model for types and levels of human interaction with automation.pdf
+The Metacognitive Demands and Opportunities of Generative AI,(Design for) Human-AI Interaction,024 - The Metacognitive Demands and Opportunities of Generative AI.pdf
+Towards Mutual Theory of Mind in Human-AI Interaction: How Language Reflects What Students Perceive About a Virtual Teaching Assistant,(Design for) Human-AI Interaction,025 - Towards Mutual Theory of Mind in Human-AI Interaction.pdf
+Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making,(Design for) Human-AI Interaction,026 - Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making.pdf
+On the Theoretical Limitations of Embedding-Based Retrieval,Retrieval-Augmented Generation,027 - On the Theoretical Limitations of Embedding-Based Retrieval.pdf
+Precise Zero-Shot Dense Retrieval without Relevance Labels,Retrieval-Augmented Generation,028 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf
+Sufficient Context: A New Lens on Retrieval Augmented Generation Systems,Retrieval-Augmented Generation,029 - Sufficient Context.pdf
+Language Models Do Not Embed Numbers Continuously,Retrieval-Augmented Generation,030 - Language Models Do Not Embed Numbers Continuously.pdf
+R-WoM: Retrieval-augmented World Model For Computer-use Agents,Retrieval-Augmented Generation,031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf
+"The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling: A Survey",Building Agents,"032 - The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling A Survey.pdf"
+A practical guide to building agents,Building Agents,033 - A practical guide to building agents.pdf
+Building effective agents,Building Agents,034 - Building effective agents.pdf
+Agent Design Patterns for Assistance Systems in various Domains – a Survey,Building Agents,035 - Agent Design Patterns for Assistance Systems in various Domains.pdf
+Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks,Building Agents,036 - Plan-and-Act Improving Planning of Agents for Long-Horizon Tasks.pdf
+ReAct: Synergizing Reasoning and Acting in Language Models,Building Agents,037 - ReAct Synergizing Reasoning and Acting in Language Models.pdf
+Reflexion: Language Agents with Verbal Reinforcement Learning,Building Agents,038 - Reflexion Language Agents with Verbal Reinforcement Learning.pdf
+Precise Zero-Shot Dense Retrieval without Relevance Labels,Building Agents,039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf
+RAAS: LLM Agentic System Architecture Search with GRPO,Building Agents,040 - RAAS LLM Agentic System Architecture Search with GRPO.pdf
+ReWOO: Decoupling Reasoning from Observations for Efficient Augmented Language Models,Building Agents,041 - ReWOO Decoupling Reasoning from Observations for Efficient Augmented Language Models.pdf
+Self-Compacting Language Model Agents,Building Agents,042 - Self-Compacting Language Model Agents.pdf
+Agent Harness for Large Language Model Agents: A Survey,Building Agents,043 - Agent Harness for Large Language Model Agents.pdf
+Meta-Harness: End-to-End Optimization of Model Harnesses,Building Agents,044 - Meta-Harness End-to-End Optimization of Model Harnesses.pdf
+Agentless: Demystifying LLM-based Software Engineering Agents,Building Agents,045 - Agentless.pdf
+Automated Design of Agentic Systems,Self-improvement/Evolution,046 - Automated Design of Agentic Systems.pdf
+AgentBreeder: Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement,Self-improvement/Evolution,047 - AgentBreeder Mitigating the AI Safety Risks of Multi-Agent Scaffolds via Self-Improvement.pdf
+CliffSearch: Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery,Self-improvement/Evolution,048 - CliffSearch Structured Agentic Co-Evolution over Theory and Code for Scientific Algorithm Discovery.pdf
+AgentSquare: Automatic LLM Agent Search in Modular Design Space,Self-improvement/Evolution,049 - AgentSquare Automatic LLM Agent Search in Modular Design Space.pdf
+ABSTRAL: Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization,Building Agents,050 - ABSTRAL Automatic Design of Multi-Agent Systems Through Iterative Refinement and Topology Optimization.pdf
+Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models,Building Agents,051 - Agentic Context Engineering Evolving Contexts for Self-Improving Language Models.pdf
+Creating General User Models from Computer Use,Building Agents,052 - Creating General User Models from Computer Use.pdf
+Experience-Driven Exploration for Efficient API-Free AI Agents,Building Agents,053 - Experience-Driven Exploration for Efficient API-Free AI Agents.pdf
+Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds,Building Agents,054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf
+Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots,Building Agents,055 - Leveraging HyDE and RAG in Gemma LLM Framework for Enlightened Deep Learning Chatbots.pdf
+ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory,Building Agents,056 - ReasoningBank Scaling Agent Self-Evolving with Reasoning Memory.pdf
+HERMES: Towards Efficient and Verifiable Mathematical Reasoning in LLMs,Building Agents,057 - HERMES Towards Efficient and Verifiable Mathematical Reasoning in LLMs.pdf
+Agent Harness for Large Language Model Agents: A Survey,Building Agents,058 - Agent Harness for Large Language Model Agents.pdf
+Learning from Online Videos at Inference Time for Computer-Use Agents,Building Agents,059 - Learning from Online Videos at Inference Time for Computer-Use Agents.pdf
+Division-of-Thoughts: Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents,Building Agents,060 - Division-of-Thoughts Harnessing Hybrid Language Model Synergy for Efficient On-Device Agents.pdf
+Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems,Building Agents,061 - Stop Wasting Your Tokens Towards Efficient Runtime Multi-Agent Systems.pdf
+Why Do Multi-Agent LLM Systems Fail?,Building Agents,062 - Why Do Multi-Agent LLM Systems Fail.pdf
+Towards a Science of Scaling Agent Systems,Building Agents,063 - Towards a Science of Scaling Agent Systems.pdf
+AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework,AI Agent Frameworks,064 - AutoGen Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework.pdf
+DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines,AI Agent Frameworks,065 - DSPy Compiling Declarative Language Model Calls into Self-Improving Pipelines.pdf
+OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning,AI Agent Frameworks,066 - OctoTools An Agentic Framework with Extensible Tools for Complex Reasoning.pdf
+Intent-Driven Network Management with Multi-Agent LLMs: The Confucius Framework,AI Agent Frameworks,067 - Intent-Driven Network Management with Multi-Agent LLMs.pdf
+Generative Agents: Interactive Simulacra of Human Behavior,Applications: Simulations,068 - Generative Agents Interactive Simulacra of Human Behavior.pdf
+Are LLM Agents Behaviorally Coherent? Latent Profiles for Social Simulation,Applications: Simulations,069 - Are LLM Agents Behaviorally Coherent Latent Profiles for Social Simulation.pdf
+LLM Social Simulations Are a Promising Research Method,Applications: Simulations,070 - LLM Social Simulations Are a Promising Research Method.pdf
+LLM Agents can Autonomously Hack Websites,Applications: Simulations,071 - LLM Agents can Autonomously Hack Websites.pdf
+AgentSociety 2: An Integrated Research Environment for Executable Social Science,Applications: Simulations,072 - AgentSociety 2 An Integrated Research Environment for Executable Social Science.pdf
+ChatDev: Communicative Agents for Software Development,Applications: Simulations,073 - ChatDev Communicative Agents for Software Development.pdf
+Multi-Agent Collaboration via Evolving Orchestration,Applications: Simulations,074 - Multi-Agent Collaboration via Evolving Orchestration.pdf
+Simulating Eating Disorder Patients with LLMs: Evaluating Psychological Persona Stability in Multi-Turn Conversations,Applications: Simulations,075 - Simulating Eating Disorder Patients with LLMs Evaluating Psychological Persona Stability in Multi-Turn Conversations.pdf
+Simulating Teams with LLM Agents: Interactive 2D Environments for Studying Human-AI Dynamics,Applications: Simulations,076 - Simulating Teams with LLM Agents Interactive 2D Environments for Studying Human-AI Dynamics.pdf
+Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents,Applications: Simulations,077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf
+Whose Personae? Synthetic Persona Experiments in LLM Research and Pathways to Transparency,Applications: Simulations,078 - Whose Personae.pdf
+Modeling Earth-Scale Human-Like Societies with One Billion Agents,Applications: Simulations,079 - Modeling Earth-Scale Human-Like Societies with One Billion Agents.pdf
+MatrAIx: Simulating the World with 8.3 Billion Persona Agents,Applications: Simulations,080 - MatrAIx Simulating the World with 8.3 Billion Persona Agents.pdf
+Deliberate Lab: A Platform for Real-Time Human-AI Social Experiments,Applications: Simulations,081 - Deliberate Lab A Platform for Real-Time Human-AI Social Experiments.pdf
+The Anatomy of a Personal Health Agent,Applications: Healthcare,082 - The Anatomy of a Personal Health Agent.pdf
+Towards autonomous medical artificial intelligence agents,Applications: Healthcare,083 - Towards autonomous medical artificial intelligence agents.pdf
+The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,Applications: Science,084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf
+DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively,Applications: Science,085 - DeepScientist Advancing Frontier-Pushing Scientific Findings Progressively.pdf
+RhinoInsight: Improving Deep Research throughControl Mechanisms for Model Behavior and Context,Applications: Science,086 - RhinoInsight Improving Deep Research throughControl Mechanisms for Model Behavior and Context.pdf
+What Does It Take to Be a Good AI Research Agent? Studying the Role of Ideation Diversity,Applications: Science,087 - What Does It Take to Be a Good AI Research Agent Studying the Role of Ideation Diversity.pdf
+Towards Execution-Grounded Automated AI Research,Applications: Science,088 - Towards Execution-Grounded Automated AI Research.pdf
+SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery,Applications: Science,089 - SwarmResearch Orchestrating Coding Agents for Open-Ended Discovery.pdf
+Recursive self-improvement of AI research agents,Applications: Science,090 - Recursive self-improvement of AI research agents.pdf
+"ResearchStudio-Reel: Automate the Last Mile of Research from Paper to Poster, Video, and Blog",Applications: Science,"091 - ResearchStudio-Reel Automate the Last Mile of Research from Paper to Poster, Video, and Blog.pdf"
+Reimagining research papers as interactive and reliable AI agents,Applications: Science,092 - Reimagining research papers as interactive and reliable AI agents.pdf
+Can AI agents conduct open-ended AI research? Early evidence from two case studies,Applications: Science,093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf
+"ScienceFlow: A long-horizon agent for ML research, scientific discovery and beyond",Applications: Science,"094 - ScienceFlow A long-horizon agent for ML research, scientific discovery and beyond.pdf"
+What Happens During Autonomous Deep Research After the User Steps Away?,Applications: Science,095 - What Happens During Autonomous Deep Research After the User Steps Away.pdf
+SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation,Applications: Science,096 - SlideGen Collaborative Multimodal Agents for Scientific Slide Generation.pdf
+Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration,Applications: Science,097 - Clarus Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration.pdf
+PaperBanana: Automating Academic Illustration for AI Scientists,Applications: Science,098 - PaperBanana Automating Academic Illustration for AI Scientists.pdf
+Democratizing AI scientists using ToolUniverse,Applications: Science,099 - Democratizing AI scientists using ToolUniverse.pdf
+OmniScientist: An Omni-Modal Omni-Discipline AI Scientist,Applications: Science,100 - OmniScientist An Omni-Modal Omni-Discipline AI Scientist.pdf
+SciToolAgent: A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration,Applications: Science,101 - SciToolAgent A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.pdf
+A Survey of Vibe Coding with Large Language Models,Applications: Software Development,102 - A Survey of Vibe Coding with Large Language Models.pdf
+Answering Developer Questions with Annotated Agent-Discovered Program Traces,Applications: Software Development,103 - Answering Developer Questions with Annotated Agent-Discovered Program Traces.pdf
+A Survey of Data Agents: Emerging Paradigm or Overstated Hype?,Applications: Data Science,104 - A Survey of Data Agents Emerging Paradigm or Overstated Hype.pdf
+Exploring the role of large language models in the scientiﬁc method: from hypothesis to discovery,Applications: Science,105 - Exploring the role of large language models in the scientiﬁc method from hypothesis to discovery.pdf
+SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents,Applications: Science,106 - SCP Accelerating Discovery with a Global Web of Autonomous Scientific Agents.pdf
+LLM Agents as Social Scientists: A Human–AI Collaborative Platform for Social Science Automation,Applications: Science,107 - LLM Agents as Social Scientists A Human–AI Collaborative Platform for Social Science Automation.pdf
+IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation,Applications: Science,108 - IdeaScientist Orchestrating Agents for Grounded Scientific Ideation.pdf
+"PARNESS: A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cross-Run Knowledge Accumulation",Applications: Science,"109 - PARNESS A Paper Harness for End-to-End Automated Scientific Research with Dynamic Workflows, Full-Text Indexing, and Cro.pdf"
+AgenticData: An Agentic Data Analytics System for Heterogeneous Data,Applications: Science,110 - AgenticData An Agentic Data Analytics System for Heterogeneous Data.pdf
+Apodex 1.1: Scaling Agentic Intelligence for Complex Work,Applications: Science,111 - Apodex 1.1 Scaling Agentic Intelligence for Complex Work.pdf
+Bilevel Autoresearch: Meta-Autoresearching Itself,Applications: Analytics,112 - Bilevel Autoresearch Meta-Autoresearching Itself.pdf
+Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts,Applications: Science,113 - Why LLMs Aren't Scientists Yet Lessons from Four Autonomous Research Attempts.pdf
+EduAgentQG: A Multi-Agent Workflow Framework for Personalized Question Generation,Applications: Education,114 - EduAgentQG A Multi-Agent Workflow Framework for Personalized Question Generation.pdf
+Can AI Prompt Humans? Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awareness,Applications: Games,115 - Can AI Prompt Humans Multimodal Agents Prompt Players’ Game Actions and Show Consequences to Raise Sustainability Awaren.pdf
+LARP: Language-Agent Role Play for Open-World Games,Applications: Games,116 - LARP Language-Agent Role Play for Open-World Games.pdf
+Can Large Language Models Serve as Data Analysts? A Multi-Agent Assisted Approach for Qualitative Data Analysis,Applications: Data Science,117 - Can Large Language Models Serve as Data Analysts A Multi-Agent Assisted Approach for Qualitative Data Analysis.pdf
+RedAgent: An Autonomous Agent for Context-aware Red Teaming of LLM Jailbreaks,Applications: Security,118 - RedAgent.pdf
+Agents of Chaos,Applications: Security,119 - Agents of Chaos.pdf
+A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics,Applications: Analytics,120 - A Design Space for Intelligent Agents in Mixed-Initiative Visual Analytics.pdf
+Context Engineering for AI Agents in Open-Source Software,Applications: Software Development,121 - Context Engineering for AI Agents in Open-Source Software.pdf
+Cradle: Empowering Foundation Agents towards General Computer Control,Applications: Computer Use,122 - Cradle.pdf
+Confucius Code Agent: An Open-sourced AI Software Engineer at Industrial Scale,Applications: Software Development,123 - Confucius Code Agent An Open-sourced AI Software Engineer at Industrial Scale.pdf
+Data Interpreter: An LLM Agent For Data Science,Applications: Data Science,124 - Data Interpreter An LLM Agent For Data Science.pdf
+Autodata: An agentic data scientist to create high quality synthetic data,Applications: Synthetic Data,125 - Autodata An agentic data scientist to create high quality synthetic data.pdf
+ChoiceMates: Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions,Applications: Decision-Making,126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf
+Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques,Applications: Healthcare,127 - Synthetic Arabic Medical Dialogues Using Advanced Multi-Agent LLM Techniques.pdf
+Voyager: An Open-Ended Embodied Agent with Large Language Models,Applications: Embodied Agents,128 - Voyager An Open-Ended Embodied Agent with Large Language Models.pdf
+The potential existential threat of large language models to online survey research,Applications: Survey Research,129 - The potential existential threat of large language models to online survey research.pdf
+Surfer 2: The Next Generation of Cross-Platform Computer Use Agents,Applications: Computer Use,130 - Surfer 2 The Next Generation of Cross-Platform Computer Use Agents.pdf
+From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era,Applications: Music,131 - From Generation to Attribution Music AI Agent Architectures for the Post-Streaming Era.pdf
+ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality,Applications: Augmented Reality,132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf
+ReviewerToo: Should AI Join The Program Committee? A Look At The Future of Peer Review,Applications: Science,133 - ReviewerToo Should AI Join The Program Committee A Look At The Future of Peer Review.pdf
+G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment,Evaluating Agents,134 - G-Eval NLG Evaluation using GPT-4 with Better Human Alignment.pdf
+Humanity's Last Exam,Evaluating Agents,135 - Humanity's Last Exam.pdf
+Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents,Evaluating Agents,136 - Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents.pdf
+Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation,Evaluating Agents,137 - Holistic Agent Leaderboard The Missing Infrastructure for AI Agent Evaluation.pdf
+Self-Preference Bias in LLM-As-A-Judge,Evaluating Agents,138 - Self-Preference Bias in LLM-As-A-Judge.pdf
+Agent-as-a-Judge: Evaluating Agents with Agents,Evaluating Agents,139 - Agent-as-a-Judge: Evaluating Agents with Agents.pdf
+Discovering Language Model Behaviors with Model-Written Evaluations,Evaluating Agents,140 - Discovering Language Model Behaviors with Model-Written Evaluations.pdf
+τ2-Bench: Evaluating Conversational Agents in a Dual-Control Environment,Evaluating Agents,141 - τ2-Bench Evaluating Conversational Agents in a Dual-Control Environment.pdf
+SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,Evaluating Agents,142 - SkillsBench Benchmarking How Well Agent Skills Work Across Diverse Tasks.pdf
+AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite,Evaluating Agents,143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf
+Agents' Last Exam,Evaluating Agents,144 - Agents' Last Exam.pdf
+Stop Comparing LLM Agents Without Disclosing the Harness,Evaluating Agents,145 - Stop Comparing LLM Agents Without Disclosing the Harness.pdf
+Harness-Bench: Measuring Harness Effects across Models in Realistic Agent Workflows,Evaluating Agents,146 - Harness-Bench Measuring Harness Effects across Models in Realistic Agent Workflows.pdf
+EU-Agent-Bench: Measuring Illegal Behavior of LLM Agents Under EU Law,Evaluating Agents,147 - EU-Agent-Bench Measuring Illegal Behavior of LLM Agents Under EU Law.pdf
+"Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",Evaluating Agents,"148 - Terminal-Bench Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces.pdf"
+Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets,Evaluating Agents,149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf
+Test-Driven AI Agent Definition (TDAD): Compiling Tool-Using Agents from Behavioral Specifications,Evaluating Agents,150 - Test-Driven AI Agent Definition (TDAD) Compiling Tool-Using Agents from Behavioral Specifications.pdf
+SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale,Evaluating Agents,151 - SWE-rebench V2 Language-Agnostic SWE Task Collection at Scale.pdf
+CreativityBench: Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing,Evaluating Agents,152 - CreativityBench Evaluating Agent Creative Reasoning via Affordance-Based Tool Repurposing.pdf
+RescueBench: Can Embodied Agents Save Lives in the Wild?,Evaluating Agents,153 - RescueBench Can Embodied Agents Save Lives in the Wild.pdf
+"Agents Are Systems, Not Models: Rethinking Agentic Evaluation",Evaluating Agents,"154 - Agents Are Systems, Not Models Rethinking Agentic Evaluation.pdf"
+Task Contamination: Language Models May Not Be Few-Shot Anymore,Evaluating Agents,155 - Task Contamination Language Models May Not Be Few-Shot Anymore.pdf
+WebArena: A Realistic Web Environment for Building Autonomous Agents,Evaluating Agents,156 - WebArena A Realistic Web Environment for Building Autonomous Agents.pdf
+Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training,Challenges: Safety and Security,157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf
+Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems,Challenges: Safety and Security,158 - Prompt Infection LLM-to-LLM Prompt Injection within Multi-Agent Systems.pdf
+AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents,Challenges: Safety and Security,159 - AgentDojo A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.pdf
+Evaluating LLM Safety Across Child Development Stages: A Simulated Agent Approach,Challenges: Safety and Security,160 - Evaluating LLM Safety Across Child Development Stages A Simulated Agent Approach.pdf
+Can Large Language Models Develop Gambling Addiction?,Challenges: Safety and Security,161 - Can Large Language Models Develop Gambling Addiction.pdf
+Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety,Challenges: Safety and Security,162 - Chain of Thought Monitorability A New and Fragile Opportunity for AI Safety.pdf
+Agent2Agent Threats in Safety-Critical LLM Assistants: A Human-Centric Taxonomy,Challenges: Safety and Security,163 - Agent2Agent Threats in Safety-Critical LLM Assistants A Human-Centric Taxonomy.pdf
+AI Agent Traps,Challenges: Safety and Security,164 - AI Agent Traps.pdf
+MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents,Challenges: Safety and Security,165 - MELON.pdf
+Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs,Challenges: Safety and Security,166 - Claudini Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs.pdf
+The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies,Challenges: Safety and Security,167 - The Emerged Security and Privacy of LLM Agent A Survey with Case Studies.pdf
+AI Agents Enable Adaptive Computer Worms,Challenges: Safety and Security,168 - AI Agents Enable Adaptive Computer Worms.pdf
+Ctrl-Z: Controlling AI Agents via Resampling,Challenges: Safety and Security,169 - Ctrl-Z Controlling AI Agents via Resampling.pdf
+MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval,Challenges: Safety and Security,170 - MemoryGraft Persistent Compromise of LLM Agents via Poisoned Experience Retrieval.pdf
+Towards Understanding Sycophancy in Language Models,Challenges: Other,171 - Towards Understanding Sycophancy in Language Models.pdf
+Ethical Coordination of LLM Multi-Agent Systems,Challenges: Other,172 - Ethical Coordination of LLM Multi-Agent Systems.pdf
+AI bots are flooding researchers with requests for money and time,Challenges: Other,173 - AI bots are flooding researchers with requests for money and time.pdf
+"Tool Receipts, Not Zero-Knowledge Proofs: Practical Hallucination Detection for AI Agents",Challenges: Other,"174 - Tool Receipts, Not Zero-Knowledge Proofs Practical Hallucination Detection for AI Agents.pdf"
+WOLF: Werewolf-based Observations for LLM Deception and Falsehoods,Challenges: Other,175 - WOLF.pdf
+Emergence of human-like polarization among large language model agents,Emergent Abilities and World Models,176 - Emergence of human-like polarization among large language model agents.pdf
+Emergent Abilities of Large Language Models,Emergent Abilities and World Models,177 - Emergent Abilities of Large Language Models.pdf
+Molt Dynamics: Emergent Social Phenomena in Autonomous AI Agent Populations,Emergent Abilities and World Models,178 - Molt Dynamics.pdf
+Are Emergent Abilities in Large Language Models just In-Context Learning?,Emergent Abilities and World Models,179 - Are Emergent Abilities in Large Language Models just In-Context Learning.pdf
+Latent Collaboration in Multi-Agent Systems,Emergent Abilities and World Models,180 - Latent Collaboration in Multi-Agent Systems.pdf
+"Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",Emergent Abilities and World Models,"181 - Agentic World Modeling Foundations, Capabilities, Laws, and Beyond.pdf"
+The Ethics of Advanced AI Assistants,Ethics,182 - The Ethics of Advanced AI Assistants.pdf
+We need a new ethics for a world of AI agents,Ethics,183 - We need a new ethics for a world of AI agents.pdf
