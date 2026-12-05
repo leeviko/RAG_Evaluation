@@ -1,3 +1,4 @@
+import argparse
 import csv
 import json
 import random
@@ -401,22 +402,26 @@ def write_jsonl(rows: Iterable[GeneratedQuestion], output_path: str) -> int:
   return count
 
 
-def main():
+def main(argv: list[str] | None = None):
+  parser = argparse.ArgumentParser()
+  parser.add_argument(
+    "--seed", type=int, default=6767, help="Seed for document sampling and question type assignment"
+  )
+  parser.add_argument("--question-count", type=int, default=100, help="Number of questions to generate")
+  parser.add_argument("--output", default="evals/datasets/generated.jsonl", help="Output JSONL path")
+  args = parser.parse_args(argv)
 
-  seed = 6767
   docs_csv = "document_manifest.csv"
   docs_dir = "docs"
-  output = "evals/datasets/generated_v2.jsonl"
-  question_count = 100
 
   load_dotenv()
 
   docs = load_documents_by_category(docs_csv, docs_dir)
-  selected_docs = sample_documents(docs, question_count, seed)
-  rows = generate_dataset(selected_docs, question_count, seed)
-  written = write_jsonl(rows, output)
+  selected_docs = sample_documents(docs, args.question_count, args.seed)
+  rows = generate_dataset(selected_docs, args.question_count, args.seed)
+  written = write_jsonl(rows, args.output)
 
-  print(f"Wrote {written} questions to {output}")
+  print(f"Wrote {written} questions to {args.output}")
 
 
 if __name__ == "__main__":

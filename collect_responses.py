@@ -4,11 +4,11 @@ from pathlib import Path
 
 from rag_client import RAGClient
 
-DATASET = Path("evals/datasets/generated_v2.jsonl")
-OUTPUT = Path("evals/experiments/raw_responses_v2.jsonl")
+DATASET = Path("evals/datasets/generated.jsonl")
+OUTPUT = Path("evals/experiments/raw_responses.jsonl")
 
-def main(limit=None):
-    with DATASET.open(encoding="utf-8") as f:
+def main(limit=None, *, input_path=DATASET, output_path=OUTPUT):
+    with input_path.open(encoding="utf-8") as f:
         dataset = [
             json.loads(line) for line in f if line.strip()
         ]
@@ -17,15 +17,17 @@ def main(limit=None):
 
     completed = set()
 
-    if OUTPUT.exists():
-        with OUTPUT.open(encoding="utf-8") as f:
+    if output_path.exists():
+        with output_path.open(encoding="utf-8") as f:
             completed = {
                 json.loads(line)["question"]
                 for line in f if line.strip()
             }
 
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
     with RAGClient() as client:
-        with OUTPUT.open("a", encoding="utf-8") as f:
+        with output_path.open("a", encoding="utf-8") as f:
             for i, sample in enumerate(dataset, start=1):
                 question = sample["question"]
 
@@ -54,7 +56,9 @@ def main(limit=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=Path, default=DATASET, help="Input JSONL path (default: %(default)s)")
+    parser.add_argument("--output", type=Path, default=OUTPUT, help="Output JSONL path (default: %(default)s)")
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
 
-    main(args.limit)
+    main(args.limit, input_path=args.input, output_path=args.output)

@@ -17,8 +17,8 @@ from ragas.metrics.collections import (
 
 load_dotenv()
 
-INPUT = Path("evals/experiments/raw_responses_v2.jsonl")
-OUTPUT = Path("evals/experiments/scores_v2.jsonl")
+INPUT = Path("evals/experiments/raw_responses.jsonl")
+OUTPUT = Path("evals/experiments/scores.jsonl")
 MODEL = "gpt-6-luna" 
 
 client = OpenAI(
@@ -89,10 +89,10 @@ def evaluate(sample):
     }
 
 
-def main(limit=None):
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+def main(limit=None, *, input_path=INPUT, output_path=OUTPUT):
+    output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    with INPUT.open(encoding="utf-8") as f:
+    with input_path.open(encoding="utf-8") as f:
         samples = [
             json.loads(line) for line in f if line.strip()
         ]
@@ -100,14 +100,14 @@ def main(limit=None):
     samples = samples[:limit]
     completed = set()
 
-    if OUTPUT.exists():
-        with OUTPUT.open(encoding="utf-8") as f:
+    if output_path.exists():
+        with output_path.open(encoding="utf-8") as f:
             completed = {
                 json.loads(line)["question"]
                 for line in f if line.strip()
             }
 
-    with OUTPUT.open("a", encoding="utf-8") as f:
+    with output_path.open("a", encoding="utf-8") as f:
         for i, sample in enumerate(samples, start=1):
             question = sample["question"]
 
@@ -145,7 +145,9 @@ def main(limit=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=Path, default=INPUT, help="Input JSONL path (default: %(default)s)")
+    parser.add_argument("--output", type=Path, default=OUTPUT, help="Output JSONL path (default: %(default)s)")
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
 
-    main(args.limit)
+    main(args.limit, input_path=args.input, output_path=args.output)
