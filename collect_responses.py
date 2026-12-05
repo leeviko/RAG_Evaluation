@@ -58,7 +58,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--input", type=Path, default=DATASET, help="Input JSONL path (default: %(default)s)")
     parser.add_argument("--output", type=Path, default=OUTPUT, help="Output JSONL path (default: %(default)s)")
-    parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument(
+        "--limit", type=int, default=None, metavar="N",
+        help="Limit collection to the first N questions (default: all)",
+    )
     args = parser.parse_args()
 
     main(args.limit, input_path=args.input, output_path=args.output)
