@@ -4,8 +4,8 @@ from pathlib import Path
 
 from rag_client import RAGClient
 
-DATASET = Path("evals/datasets/generated.jsonl")
-OUTPUT = Path("evals/experiments/raw_responses.jsonl")
+DATASET = Path("evals/datasets/generated_v2.jsonl")
+OUTPUT = Path("evals/experiments/raw_responses_v2.jsonl")
 
 def main(limit=None):
     with DATASET.open(encoding="utf-8") as f:

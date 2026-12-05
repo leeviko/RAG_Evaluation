@@ -17,8 +17,8 @@ from ragas.metrics.collections import (
 
 load_dotenv()
 
-INPUT = Path("evals/experiments/raw_responses.jsonl")
-OUTPUT = Path("evals/experiments/scores.jsonl")
+INPUT = Path("evals/experiments/raw_responses_v2.jsonl")
+OUTPUT = Path("evals/experiments/scores_v2.jsonl")
 MODEL = "gpt-6-luna" 
 
 client = OpenAI(
@@ -37,7 +37,7 @@ llm = llm_factory(
 faithfulness = Faithfulness(llm=llm)
 precision = ContextPrecision(llm=llm)
 recall = ContextRecall(llm=llm)
-correctness = FactualCorrectness(llm=llm)
+correctness = FactualCorrectness(llm=llm, mode="recall")
 
 def evaluate(sample):
     body = sample["generation"]["body"]
@@ -118,7 +118,7 @@ def main(limit=None):
                 print(f"Skipping failed API response: {question}")
                 continue
 
-            print(f"[{i}/{len(samples)}] Evaluating: {question}")
+            print(f"[{i}/{len(samples)}] EVALUATING: {question}")
 
             result = evaluate(sample)
 
@@ -132,15 +132,15 @@ def main(limit=None):
             f.flush()
             completed.add(question)
 
-            print({
-                key: result[key]
+            print("->", {
+                key: round(result[key], 2) if result[key] is not None else None
                 for key in (
                     "faithfulness",
                     "context_precision",
                     "context_recall",
                     "factual_correctness",
                 )
-            })
+            }, "\n")
 
 
 if __name__ == "__main__":
